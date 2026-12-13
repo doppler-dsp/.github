@@ -10,7 +10,7 @@
   <a href="https://github.com/doppler-dsp/doppler/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/doppler-dsp/doppler/ci.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=CI" alt="CI"></a>
   <a href="https://doppler-dsp.github.io/doppler/"><img src="https://img.shields.io/badge/docs-doppler--dsp.github.io-0A7BBB?style=flat-square&logo=materialformkdocs&logoColor=white" alt="Docs"></a>
   <a href="https://github.com/doppler-dsp/doppler/releases/latest"><img src="https://img.shields.io/github/v/release/doppler-dsp/doppler?style=flat-square&logo=github&label=release" alt="Latest release"></a>
-  <a href="https://github.com/doppler-dsp/doppler/blob/v0.89.0/LICENSE"><img src="https://img.shields.io/github/license/doppler-dsp/doppler?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="License"></a>
+  <a href="https://github.com/doppler-dsp/doppler/blob/v0.90.0/LICENSE"><img src="https://img.shields.io/github/license/doppler-dsp/doppler?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="License"></a>
 </p>
 
 <p align="center">
@@ -44,7 +44,7 @@ implementation, no divergence, full SIMD throughput from any language.
 **New here?** Start with [Start Here](https://github.com/doppler-dsp/doppler/blob/main/docs/start-here.md) — a one-page map from
 "what are you trying to do" to the right doc.
 
-**Navigate** — [Python Quick Start](https://github.com/doppler-dsp/doppler/blob/main/docs/quickstart.md) · [Architecture](https://github.com/doppler-dsp/doppler/blob/main/docs/architecture.md) · [Gallery](https://github.com/doppler-dsp/doppler/blob/main/docs/gallery/index.md) · [Examples](https://github.com/doppler-dsp/doppler/blob/main/docs/examples/index.md) · [Guides](https://github.com/doppler-dsp/doppler/blob/main/docs/guide/index.md) · [Waveform Generator](https://github.com/doppler-dsp/doppler/blob/main/docs/guide/wfmgen/index.md) · [Design](https://github.com/doppler-dsp/doppler/blob/main/docs/design/index.md) · [Contributing](https://github.com/doppler-dsp/doppler/blob/main/docs/dev/index.md)
+**Navigate** — [Python Quick Start](https://github.com/doppler-dsp/doppler/blob/main/docs/quickstart.md) · [Architecture](https://github.com/doppler-dsp/doppler/blob/main/docs/architecture.md) · [Gallery](https://github.com/doppler-dsp/doppler/blob/main/docs/gallery/index.md) · [Guides](https://github.com/doppler-dsp/doppler/blob/main/docs/guide/index.md) · [Waveform Generator](https://github.com/doppler-dsp/doppler/blob/main/docs/guide/wfmgen/index.md) · [Design](https://github.com/doppler-dsp/doppler/blob/main/docs/design/index.md) · [Contributing](https://github.com/doppler-dsp/doppler/blob/main/docs/dev/index.md)
 
 **API Reference** — [Full Python + C API index](https://github.com/doppler-dsp/doppler/blob/main/docs/api/index.md)
 
